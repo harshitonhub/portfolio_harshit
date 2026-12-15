@@ -1,219 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="./assets/img/favicon.png">
-    <title>Harshit Jain - Portfolio</title>
-
-    <!-- Font Awesome icons -->
-    <script src="https://kit.fontawesome.com/a9cdbedf57.js" crossorigin="anonymous"></script>
-
-    <!-- Styling CSS -->
-
-    <!-- Theme 1 -->
-    <link rel="stylesheet" id="themeStylesheet" href="./assets/css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Jain | Data &amp; AI Engineer, Dublin</title>
+  <meta name="description" content="Harshit Jain, MSc Computer Science graduate (UCD). Builds production data pipelines on Azure and AWS and agentic LLM systems that call live APIs. Open to roles in Dublin.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta property="og:title" content="Harshit Jain | Data &amp; AI Engineer">
+  <meta property="og:description" content="Data pipelines, ML and agentic AI systems. MSc Computer Science graduate, UCD. Open to roles in Dublin.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/1738144937450.jpeg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230b0d10%27/%3E%3Ctext x=%2750%25%27 y=%2765%25%27 text-anchor=%27middle%27 font-family=%27monospace%27 font-size=%2716%27 fill=%27%235eead4%27%3Ehj%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/fx.css">
 </head>
-
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress"></div>
 
-    <header>
+<header class="nav">
+  <a class="nav__logo" href="#top">hj<span>.</span></a>
+  <nav aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-        <div>
-            <a href="./index.html"><span class="logo">Harshit Jain</span></a>
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero wrap">
+    <p class="chip"><span class="dot"></span> Open to work &middot; Dublin &middot; Stamp 1G, no sponsorship needed</p>
+    <div class="hero__grid">
+      <div>
+        <h1>I build <span class="rot" id="rot">data pipelines</span><br>that run on <em>real data</em>.</h1>
+        <p class="lead">
+          I'm Harshit, an MSc Computer Science graduate of University College Dublin.
+          I've shipped ETL on Azure and AWS, moved a production backend and database to GCP,
+          audited an AI product against the EU AI Act, and built an LLM race engineer that makes live API calls mid-conversation.
+        </p>
+        <div class="cta">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <a class="btn" href="./assets/Harshit-Jain-CV.pdf" download>Download CV</a>
+          <a class="btn btn--ghost" href="https://github.com/harshitonhub" target="_blank" rel="noopener">GitHub &#8599;</a>
         </div>
+      </div>
+
+      <div class="term" aria-label="Terminal summary of Harshit">
+        <div class="term__bar"><i></i><i></i><i></i><span>harshit@dublin ~</span></div>
+        <pre class="term__body" id="term" data-lines='[
+          "$ whoami",
+          "harshit jain, data &amp; ai engineer",
+          "$ cat now.txt",
+          "msc cs, ucd (graduated)",
+          "shipping @ jobgen.ai (gcp, rag, grc)",
+          "$ work-rights --ireland",
+          "stamp 1G  \u2713  24 months, no sponsor",
+          "$ status",
+          "open to roles, dublin \u25cf"
+        ]'></pre>
+      </div>
+    </div>
+
+    <dl class="stats">
+      <div><dt data-from="0" data-to="15" data-pre="+" data-suf="%">+15%</dt><dd>demand forecast accuracy</dd></div>
+      <div><dt data-from="0" data-to="30" data-pre="-" data-suf="%">-30%</dt><dd>data integration time</dd></div>
+      <div><dt data-from="1.8" data-to="4" data-dec="1" data-pre="1.8 &rarr; ">1.8 &rarr; 4.0</dt><dd>detection signal-to-noise</dd></div>
+      <div><dt data-from="0" data-to="1000">1,000</dt><dd>run Monte Carlo simulator</dd></div>
+    </dl>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee__track">
+      <span>Python</span><span>SQL</span><span>PySpark</span><span>Databricks</span><span>Azure</span><span>AWS</span><span>GCP</span><span>FastAPI</span><span>Docker</span><span>PostgreSQL</span><span>MongoDB</span><span>RAG</span><span>LLM agents</span><span>scikit-learn</span><span>PyTorch</span>
+      <span>Python</span><span>SQL</span><span>PySpark</span><span>Databricks</span><span>Azure</span><span>AWS</span><span>GCP</span><span>FastAPI</span><span>Docker</span><span>PostgreSQL</span><span>MongoDB</span><span>RAG</span><span>LLM agents</span><span>scikit-learn</span><span>PyTorch</span>
+    </div></div>
+  </section>
+
+  <!-- Projects -->
+  <section class="wrap section reveal" id="work">
+    <div class="section__head">
+      <h2>Selected work</h2>
+      <p>Side projects and coursework, built end to end.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card card--wide">
+        <div class="card__tag">Agentic AI</div>
+        <h3>Formula 1 Pit Wall Race Engineer</h3>
+        <p>
+          A stateful LLM agent that acts as a race engineer. It runs a tool-calling loop across
+          file search, a code interpreter and <strong>seven live function callbacks</strong> that pull
+          OpenF1 telemetry and weather into the conversation, so answers reflect conditions seconds old.
+          Includes tyre degradation modelling, undercut window analysis and a 1,000-run Monte Carlo championship simulator.
+        </p>
+        <ul class="tags"><li>Python</li><li>OpenAI Responses API</li><li>SQLite</li><li>OpenF1</li></ul>
+        <a class="card__link" href="https://github.com/harshitonhub/grid-oracle-f1-agent" target="_blank" rel="noopener">View repository &#8599;</a>
+      </article>
+
+      <article class="card card--wide">
+        <div class="card__tag">AI governance</div>
+        <h3>EU AI Act Compliance Platform</h3>
+        <p>
+          Open-source, self-hostable system that classifies an AI system against Regulation (EU) 2024/1689,
+          maps the obligations that apply, assesses evidence and produces a cited report with gaps and human-review flags.
+          Deterministic code decides facts and rules, the LLM is used only where interpretation is needed, and every
+          output is schema-validated. Tenant isolation is enforced by the ORM, backed by 25 adversarial tests.
+        </p>
+        <ul class="tags"><li>Python</li><li>SQLAlchemy</li><li>Anthropic API</li><li>Multi-tenant</li></ul>
+        <a class="card__link" href="https://github.com/harshitonhub/eu-ai-act-compliance" target="_blank" rel="noopener">View repository &#8599;</a>
+      </article>
+
+      <article class="card">
+        <div class="card__tag">Data engineering</div>
+        <h3>Cloud Healthcare Data Warehouse</h3>
+        <p>Raw CSV to insight on AWS: S3 ingestion, Glue transformations, automated schema discovery and an Athena query layer for risk-group and premium analysis.</p>
+        <ul class="tags"><li>S3</li><li>Glue</li><li>Athena</li><li>SQL</li></ul>
+        <a class="card__link" href="https://github.com/harshitonhub/cloud-healthcare-analytics" target="_blank" rel="noopener">View repository &#8599;</a>
+      </article>
+
+      <article class="card">
+        <div class="card__tag">Multi-agent systems</div>
+        <h3>Cooperative Vacuum Agents</h3>
+        <p>UCD coursework in the ASTRA agent language and Java: agents clean a partially observable grid, claim targets by messaging, and route with a custom gradient pathfinder.</p>
+        <ul class="tags"><li>Java</li><li>ASTRA</li><li>Pathfinding</li></ul>
+        <a class="card__link" href="https://github.com/harshitonhub/Vaccummworld" target="_blank" rel="noopener">View repository &#8599;</a>
+      </article>
+
+      <article class="card">
+        <div class="card__tag">Data engineering</div>
+        <h3>Azure ETL Pipeline</h3>
+        <p>Data Factory, Data Lake Storage and Databricks (PySpark) pipeline built for large, mixed-source datasets, with a focus on data integrity and performance.</p>
+        <ul class="tags"><li>Azure Data Factory</li><li>ADLS</li><li>Databricks</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="wrap section reveal" id="experience">
+    <div class="section__head">
+      <h2>Experience</h2>
+      <p>Industry work across AI, cloud and data.</p>
+    </div>
+
+    <ol class="timeline">
+      <li>
+        <div class="timeline__when">Sep 2026 &ndash; Present</div>
         <div>
-            <ul>
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-                <li>
-                    <a href="#about">About</a>
-                </li>
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
+          <h3>AI Engineer &amp; GRC Auditor <span>JobGen.AI</span></h3>
+          <ul>
+            <li>Led a governance and AI-compliance audit of an AI recruiting platform against the EU AI Act and GDPR: 43 findings across the public site, candidate portal and recruiter workspace, plus seven draft policy documents and a remediation plan.</li>
+            <li>Cut a production backend and Postgres database over from Render to Google Cloud in Sydney (Compute Engine, Cloud SQL, Caddy with automatic TLS), with row-count verification tooling and a tested rollback path.</li>
+            <li>Designed a RAG property-sales chatbot (FastAPI, Postgres with pgvector) that detects buy, sell, rent and franchise intent and surfaces matching listings.</li>
+          </ul>
         </div>
+      </li>
+      <li>
+        <div class="timeline__when">May 2026 &ndash; Aug 2026</div>
+        <div>
+          <h3>AI / ML Engineering Intern <span>Cavallor&eacute;</span></h3>
+          <ul>
+            <li>Migrated a multi-tenant platform from PostgreSQL to MongoDB Atlas, standardising schema across thermal-imaging and GPS/IMU streams while keeping longitudinal data intact.</li>
+            <li>Consolidated a six-service backend into one containerised FastAPI service, ending recurring outages, and raised automated-detection signal-to-noise from 1.8 to 4.0.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="timeline__when">Feb 2025 &ndash; Jul 2025</div>
+        <div>
+          <h3>Data Science Intern <span>Celebal Technologies</span></h3>
+          <ul>
+            <li>Lifted demand forecast accuracy by 15% with scikit-learn pipelines: engineered lag features, cross-validated tuning, reusable model interfaces.</li>
+            <li>Cut data integration time by 30% by re-architecting ETL across Azure Data Factory, Databricks (PySpark) and ADLS into parameterised flows. Presented results to business stakeholders.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="timeline__when">Jun 2024 &ndash; Aug 2024</div>
+        <div>
+          <h3>Data Engineering Intern <span>Celebal Technologies</span></h3>
+          <ul>
+            <li>Built and maintained ETL pipelines on Azure, running PySpark jobs for large-scale transformation and validation, and partnered with the analytics team to improve output reliability.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
 
-    </header>
+    <div class="edu">
+      <div>
+        <h3>MSc Computer Science</h3>
+        <p>University College Dublin, Sep 2025 &ndash; Sep 2026</p>
+        <p class="muted">Agentic AI, Machine Learning, Scalable Backend Systems, Data Engineering, Cloud Computing</p>
+      </div>
+      <div>
+        <h3>BCA, Computer Applications</h3>
+        <p>Amity University Rajasthan, Jul 2022 &ndash; Jul 2025</p>
+        <p class="muted">Microsoft Azure Fundamentals (AZ-900) &middot; Azure Data Fundamentals (DP-900)</p>
+      </div>
+    </div>
+  </section>
 
-    <main>
+  <!-- Skills -->
+  <section class="wrap section reveal" id="skills">
+    <div class="section__head">
+      <h2>Toolbox</h2>
+      <p>What I reach for.</p>
+    </div>
+    <div class="skills">
+      <div><h3>Languages</h3><p>Python, SQL, Java, JavaScript / Node.js, C++</p></div>
+      <div><h3>Data engineering</h3><p>Azure Data Factory, ADLS, Databricks, PySpark, AWS Glue, S3, Athena, Redshift, ETL design, warehousing</p></div>
+      <div><h3>ML &amp; AI</h3><p>scikit-learn, PyTorch, TensorFlow, pandas, NumPy, OpenAI and Anthropic APIs, LangChain, Hugging Face, RAG, vector stores, multi-agent systems, MLflow</p></div>
+      <div><h3>Platform</h3><p>Azure, AWS, Docker, FastAPI, REST, microservices, Git, CI/CD, PostgreSQL, MongoDB</p></div>
+    </div>
+  </section>
 
-        <!-- Hero Section -->
-        <section class="hero-section" id="home">
-            <div>
-                <div>
-                    <h4 title="Hello, How are you?">Hi, There!</h4>
-                    <h2 class="hero-section__title">I'm <span>Harshit Jain</span></h2>
-                    <p class="hero-section__desc">I am Harshit Jain, a Bachelor of Computer Application (BCA) student at Amity University Rajasthan (2022-2025), with a strong foundation in software development, data engineering, and cloud technologies.</p>
-                </div>
+  <!-- Contact -->
+  <section class="wrap section reveal contact" id="contact">
+    <h2>Let's talk.</h2>
+    <p class="lead">
+      I'm looking for roles in Data Engineering, Data Science or AI Engineering in Dublin.
+      I hold Stamp 1G, so I can work in Ireland for 24 months with no sponsorship needed.
+    </p>
+    <div class="cta">
+      <a class="btn btn--primary" href="mailto:harshitjain25@outlook.com">harshitjain25@outlook.com</a>
+      <a class="btn" href="https://linkedin.com/in/harshitjain01" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+      <a class="btn" href="https://github.com/harshitonhub" target="_blank" rel="noopener">GitHub &#8599;</a>
+    </div>
+  </section>
 
-                <ul class="social-icons">
-                    <!-- Social Icons -->
-                    <li>
-                        <a href="https://www.linkedin.com/in/harshit-jain-683275214/" target="_blank"><i
-                                class="fa-brands fa-linkedin"></i></a>
-                    </li>
-                </ul>
+</main>
 
-                <div class="hero-buttons">
-                    <button class="btn btn-primary" title="Got something on mind? Let’s connect!">Connect</button>
-                    <button class="btn btn-dark-outlined">
-                        <a href="./assets/my resume/Harshit Jain- BCA- 2025- AUR.pdf" download>Download CV</a>
-                    </button>
-                </div>
-            </div>
+<footer class="wrap">
+  <p>&copy; <span id="year">2026</span> Harshit Jain. Built by hand, no framework.</p>
+</footer>
 
-            <div class="hero-img">
-                <img src="assets/img/1738144937450.jpeg" alt="Harshit-portfolio" width="350">
-            </div>
-        </section>
-
-        <!-- About Section  -->
-        <section class="about-section" id="about">
-
-            <div class="about-img">
-                <img src="assets/img/1738144937450.jpeg" alt="harshit-portfolio">
-            </div>
-
-            <div class="about-content">
-                <h4>About Me</h4>
-                <h2>I am a <br> <span>Data Engineer</span></h2>
-                <p>Enthusiastic Computer Applications major with a strong 
-                    foundation in cloud technologies (Azure, AWS), 
-                    data engineering (ETL pipelines, Databricks, PySpark),
-                     and programming languages like Python, Java, and SQL.
-                      Driven by a passion for learning and innovation,
-                       I am eager to contribute effectively to impactful
-                        projects in software development, data engineering,
-                         and cloud solutions.
-                </p>
-
-                <button class="btn btn-primary">
-                    <a href="https://www.linkedin.com/in/harshit-jain-683275214/" target="_blank">
-                        Know More <i class="fa-solid fa-arrow-right-to-bracket"></i>
-                    </a>
-                </button>
-            </div>
-
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects-section" id="projects">
-            <h2>My <span>Projects</span></h2>
-            <div class="projects-cards">
-                <div class="projects-card-box">
-                    <div class="projects-card-box__icons">
-                        <i class="fa-solid fa-suitcase"></i>
-                    </div>
-                    <div class="projects-card-box__desc">
-                        <h4>Development of Food Delivery App using MERN</h4>
-                        <p>During the internship as a MERN Stack Developer at GeeksForGeeks Pvt Ltd, Noida,
-                            from June to July 2023, a key role was played in developing dynamic full-stack web applications. The
-                            work involved creating user-friendly front-end interfaces using React.js and implementing robust backend logic with Node.js and Express.js. Responsive UI/UX elements were designed to ensure seamless
-                            experiences across devices, and efficient RESTful APIs were engineered to manage data flow between
-                            the client and server. Collaboration with cross-functional teams helped integrate new features and
-                            troubleshoot complex issues, enhancing the overall functionality and stability of the applications. Handson experience in troubleshooting and debugging was gained using tools like Chrome DevTools and
-                            Postman, allowing for prompt identification and resolution of front-end and back-end bugs. Active
-                            participation in code reviews and version control using Git contributed to maintaining clean, modular, and
-                            scalable codebases, further strengthening the quality of the projects.
-
-                        </p>
-                    </div>
-                    <!-- <div class="projects-card-box__buttons">
-                        <button class="btn btn-dark-outlined">
-                            <a href="https://github.com/eeshm/blog-it-up" target="_blank">Github <i
-                                    class="fa-solid fa-external-link"></i></a>
-                        </button>
-                    </div> -->
-                </div>
-
-                </div>
-
-                <div class="projects-card-box">
-                    <div class="projects-card-box__icons">
-                        <i class="fa-solid fa-id-card"></i>
-                    </div>
-                    <div class="projects-card-box__desc">
-                        <h4>ETL Pipeline with Microsoft Azure</h4>
-                        <p>Developed an ETL pipeline using Azure services like Data Factory,
-                            Data Lake Storage, and Databricks. The project focused on efficiently processing and securing large
-                            datasets, ensuring data integrity, and optimizing performance for handling diverse data sources.
-                        </p>
-                    </div>
-                    <!-- <div class="projects-card-box__buttons">
-                        <button class="btn btn-dark-outlined">
-                            <a href="https://github.com/eeshm/VidStream"
-                                target="_blank">Github<i class="fa-solid fa-external-link"></i></a>
-                        </button>
-                    </div> -->
-                </div>
-
-                <div class="projects-card-box">
-                    <div class="projects-card-box__icons">
-                        <i class="fa-solid fa-id-card"></i>
-                    </div>
-                    <div class="projects-card-box__desc">
-                        <h4>Browser Extension</h4>
-                        <p>Developed a browser extension to enhance web browsing with custom features like
-                            content filtering and quick access to frequently visited sites. Built using React, JavaScript, and Express.js,
-                            the extension improves user productivity and personalization.
-                        </p>
-                    </div>
-                    <!-- <div class="projects-card-box__buttons">
-                        <button class="btn btn-dark-outlined">
-                            <a href="https://github.com/eeshm/music-lib-nextjs"
-                                target="_blank">Github<i class="fa-solid fa-external-link"></i></a>
-                        </button>
-                    </div> -->
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="contact-section" id="contact">
-            <h2>Contact <span>ME!</span></h2>
-            <form action="">
-                <div>
-                    <input type="text" name="name" placeholder="FullName" required>
-                </div>
-                <div>
-                    <input type="email" name="email" placeholder="Email" required>
-                </div>
-                <div>
-                    <textarea name="message" placeholder="Type Message" rows="5"></textarea>
-                </div>
-                <div>
-                    <button class="btn btn-primary">SEND MESSAGE</button>
-                </div>
-            </form>
-            <!-- <div class="contact__github">
-                <button class="btn">
-                    <a href="https://github.com/eeshm" target="_blank">
-                        <i class="fa-brands fa-github"></i> Github
-                    </a>
-                </button>
-            </div> -->
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Copyright &copy; 2025 - <a href="https://www.linkedin.com/in/harshit-jain-683275214/" target="_blank">Harshit Jain</a> - All Rights
-            Reserved.</p>
-    </footer>
-
-    <!-- JS -->
-    <script src="./assets/js/script.js"></script>
-
+<script src="./assets/js/script.js"></script>
 </body>
-
 </html>
